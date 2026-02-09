@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <form action="includes/formhandler.php" method="post">
+            <label for="firstname">First name?</label>
+            <input id="firstname" type="text" name="firstname">
+
+            <label for="lastname">Last Name?</label>
+            <input id="lastname" type="text" name="lastname">
+
+            <label for="title">Title></label>
+            <select name="title" id="title">
+                <option value="mr.">Mr.</option>
+                <option value="mrs.">Mrs.</option>
+                <option value="ms.">Ms.</option>
+                <option value="mz.">Mz.</option>
+                <option value="dr.">Dr.</option>
+            </select>
+
+            <button type="submit">Submit</button>
+        </form>
+    </main>
+</body>
+</html>

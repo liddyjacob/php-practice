@@ -1,0 +1,2 @@
+xampp stopapache
+xampp stopmysql

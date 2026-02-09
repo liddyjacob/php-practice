@@ -1,0 +1,1 @@
+tail /opt/lampp/logs/error_log
